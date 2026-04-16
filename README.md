@@ -166,3 +166,10 @@ npm run build     # emit dist/main.js
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/env-diff/
+- 📝 dev.to: https://dev.to/sendotltd/i-built-a-env-diff-tool-that-refuses-to-print-values-48d8
+<!-- /sen-publish:links -->
